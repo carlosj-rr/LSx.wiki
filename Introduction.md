@@ -1,5 +1,4 @@
-# Short Introduction
-## What is LS<sup>X</sup>?
+# What is LS<sup>X</sup>?
 
 LS<sup>X</sup> is a script in R that runs the LS³ and LS⁴ algorithms of data subsampling for multigene phylogenetic inference. Both of these algorithms do a gene-by-gene inspection of the heterogeneity of evolutionary rates among user-defined lineages of interest (LOI). Then, using criteria that differ in both algorithms (please refer to the publications or section 2.2 below for more details), they try to find a subsample of sequences that evolve at a homogeneous rate across all LOIs. If this subset is found, an alignment of the gene is produced with only the sequences that evolve homogeneously. At the same time, a table is also produced showing which sequences were “flagged” (the sequences that were removed), and which sequences were kept. If a subset of sequences that evolve at a homogeneous rate is _**not**_ found, the gene is flagged entirely.
 
@@ -7,7 +6,7 @@ Originally, a set of bash scripts were published to run LS³ on Linux computers 
 
 LS<sup>X</sup> relies on PAML (Yang 2007) for optimizing the likelihood values, so it’s very useful to know at least a little about PAML in order to understand the power and the limitations associated to its maximum likelihood calculations.
 
-## Is LS<sup>X</sup> for me?
+# Is LS<sup>X</sup> for me?
 
 Both algorithms included in LS<sup>X</sup> are for cases in which you are certain of the monophyly of 3 or more lineages, but you suspect that the relationships among them may be affected by artifacts due to lineage evolutionary rate heterogeneity, including long branch attraction (LBA). Your LOIs should comprise all of the ingroup species in the dataset. If you have some stray ingroup taxon/taxa that do/does not fall within any of your LOIs and whose position among your LOIs is not consequential, you can exclude it from the LS<sup>X</sup> analyses. If it is consequential, then, include it as a LOI on its own.
 
@@ -15,5 +14,5 @@ That said, while the amount of LOIs allowed is unlimited in the code, we recomme
 
 If you have 5 or more monophyletic lineages whose interrelationships may be affected by lineage rate heterogeneity, you can still run LS<sup>X</sup>! Simply, analyze subtrees as 3- or 4-LOI cases, and then consolidate the information.
 
-## Should I use LS³ or LS⁴?
+# Should I use LS³ or LS⁴?
 Briefly, LS³ will only consider long branches to be disrupting lineage rate heterogeneity, whereas LS⁴ will also consider short branches. We have noticed that LS³ can be more stringent, and can flag more genes than LS⁴. We use both.

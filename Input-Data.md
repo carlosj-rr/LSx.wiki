@@ -106,7 +106,7 @@ pThresh = "0.05"
 minTaxa = "1"  
 numCores = "3"  
 
-Details:  
+## Command Guide:  
 
 | Parameter | Details |
 | --- | --- |

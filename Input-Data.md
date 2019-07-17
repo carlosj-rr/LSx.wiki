@@ -65,7 +65,7 @@ The guide tree is in Newick (parenthesis) format, in which the monophylies of th
 
 **The names of all taxa/OTUs have to be identical to the names they have in the alignments**, and this tree should contain all possible taxa/OTU that will be analyzed. In other words, all of the taxa/OTUs in the alignments have to be in the tree (although not all of the taxa/OTUs in the tree have to be in all of the alignments).
 
-![](https://github.com/carlosj-rr/LSx/blob/master/manual_fig1.png)
+![](https://github.com/carlosj-rr/LSx/blob/master/other/manual_fig1.png)
 ### Figure 1
 A schematic representation of the input tree needed for LS<sup>X</sup> analyses. In the left, a phylogeny where the placing of some lineages may be the result of lineage rate heterogeneity (nodes marked with a “?”). In the right, the input tree given to LS X to reduce lineage rate heterogeneity. Four LOIs are declared, and the relationship among them is a polytomy.
 

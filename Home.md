@@ -1,4 +1,4 @@
-Welcome to the LS<sup>X</sup> wiki!
+# LS<sup>X</sup> Manual
 
 ### [Home](https://github.com/carlosj-rr/LSx/wiki)
 ### [Quick start](https://github.com/carlosj-rr/LSx/wiki/Quick-Start)
